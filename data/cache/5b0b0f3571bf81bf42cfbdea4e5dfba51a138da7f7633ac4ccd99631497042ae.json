@@ -1,0 +1,1 @@
+{"text": "The minimum mark needed to pass a lab course is 50%.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 210, "input_tokens": 261, "output_tokens": 15, "cost": 3.21e-05, "cached": false}

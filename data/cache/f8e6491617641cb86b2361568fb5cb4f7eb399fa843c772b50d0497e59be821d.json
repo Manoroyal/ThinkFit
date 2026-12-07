@@ -1,0 +1,1 @@
+{"text": "William Shakespeare", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 131, "input_tokens": 30, "output_tokens": 3, "cost": 4.2e-06, "cached": false}

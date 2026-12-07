@@ -1,0 +1,1 @@
+{"text": "The curfew is\u202f10:30\u202fPM for first\u2011year students and\u202f11:30\u202fPM for all other students.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 634, "input_tokens": 215, "output_tokens": 88, "cost": 8.505e-05, "cached": false}

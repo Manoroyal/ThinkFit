@@ -1,0 +1,1 @@
+{"text": "Paris.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 596, "input_tokens": 139, "output_tokens": 44, "cost": 4.725e-05, "cached": false}

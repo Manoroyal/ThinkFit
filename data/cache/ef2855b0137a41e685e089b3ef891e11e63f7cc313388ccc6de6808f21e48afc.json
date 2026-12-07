@@ -1,0 +1,1 @@
+{"text": "The capital of France is Paris.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 150, "input_tokens": 84, "output_tokens": 8, "cost": 1.16e-05, "cached": false}

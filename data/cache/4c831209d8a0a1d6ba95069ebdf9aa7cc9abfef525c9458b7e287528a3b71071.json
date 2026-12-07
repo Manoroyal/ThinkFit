@@ -1,0 +1,1 @@
+{"text": "15\u202f+\u202f27\u202f=\u202f42.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 705, "input_tokens": 89, "output_tokens": 39, "cost": 3.675e-05, "cached": false}

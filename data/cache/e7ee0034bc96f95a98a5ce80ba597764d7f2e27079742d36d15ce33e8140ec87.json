@@ -1,0 +1,1 @@
+{"text": "The number of handshakes equals the number of distinct pairs of people:\n\n\\[\n\\binom{12}{2} = \\frac{12 \\times 11}{2} = 66.\n\\]\n\nSo, **66 handshakes** occur.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 749, "input_tokens": 100, "output_tokens": 104, "cost": 7.74e-05, "cached": false}

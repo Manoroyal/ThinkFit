@@ -1,0 +1,1 @@
+{"text": "The hostel curfew for first-year students is 10:30 PM.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 330, "input_tokens": 359, "output_tokens": 18, "cost": 4.31e-05, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "The chemical symbol for gold is **Au**.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 221, "input_tokens": 85, "output_tokens": 10, "cost": 1.25e-05, "cached": false}

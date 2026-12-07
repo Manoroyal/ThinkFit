@@ -1,0 +1,1 @@
+{"text": "A student may borrow up to 4 books for 14 days.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 234, "input_tokens": 232, "output_tokens": 16, "cost": 2.96e-05, "cached": false}

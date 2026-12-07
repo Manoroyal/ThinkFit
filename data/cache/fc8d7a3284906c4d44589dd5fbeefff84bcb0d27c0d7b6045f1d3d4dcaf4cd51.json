@@ -1,0 +1,1 @@
+{"text": "The number of handshakes is calculated using the combination formula for choosing 2 people out of 12:\n\n$$ \\binom{12}{2} = \\frac{12 \\times 11}{2} = 66 $$\n\nSo, **66** handshakes happen.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 447, "input_tokens": 327, "output_tokens": 66, "cost": 5.91e-05, "cached": false}

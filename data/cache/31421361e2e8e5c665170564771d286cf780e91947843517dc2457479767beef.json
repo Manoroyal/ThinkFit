@@ -1,0 +1,1 @@
+{"text": "The weighted average is calculated as follows:\n\n(72 \u00d7 0.20) + (85 \u00d7 0.30) + (91 \u00d7 0.50)\n= 14.4 + 25.5 + 45.5\n= 85.4\n\nThe weighted average is **85.4**.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 436, "input_tokens": 385, "output_tokens": 79, "cost": 7.01e-05, "cached": false}

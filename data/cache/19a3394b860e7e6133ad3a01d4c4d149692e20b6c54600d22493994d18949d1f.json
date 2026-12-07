@@ -1,0 +1,1 @@
+{"text": "The weighted average is  \n\n\\[\n72(0.20)+85(0.30)+91(0.50)=14.4+25.5+45.5=85.4\n\\]\n\nSo the student\u2019s weighted average score is **85.4**.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 876, "input_tokens": 112, "output_tokens": 166, "cost": 5.82e-05, "cached": false}

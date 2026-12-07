@@ -1,0 +1,1 @@
+{"text": "5 kilometers = **5\u202f\u00d7\u202f1,000\u202f=\u202f5,000 meters**.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 625, "input_tokens": 88, "output_tokens": 66, "cost": 5.28e-05, "cached": false}

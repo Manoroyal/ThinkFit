@@ -1,0 +1,1 @@
+{"text": "The ball costs **$0.05**.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 832, "input_tokens": 305, "output_tokens": 109, "cost": 0.00011115, "cached": false}

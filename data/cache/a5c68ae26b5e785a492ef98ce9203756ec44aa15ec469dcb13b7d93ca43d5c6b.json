@@ -1,0 +1,1 @@
+{"text": "No.  \nAttendance below 65\u202f% is not eligible for condonation, so the student must repeat the course and cannot sit the end\u2011semester exam for that course.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 608, "input_tokens": 392, "output_tokens": 175, "cost": 8.19e-05, "cached": false}

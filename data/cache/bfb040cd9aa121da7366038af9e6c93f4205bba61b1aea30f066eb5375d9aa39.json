@@ -1,0 +1,1 @@
+{"text": "Inflation is the general increase in prices and fall in the purchasing value of money over time.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 433, "input_tokens": 30, "output_tokens": 20, "cost": 1.1e-05, "cached": false}

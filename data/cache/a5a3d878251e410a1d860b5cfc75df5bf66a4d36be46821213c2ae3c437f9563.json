@@ -1,0 +1,1 @@
+{"text": "You can keep a borrowed book for **14\u202fdays** initially, and you may renew the loan **once** for an additional **7\u202fdays**, giving a maximum of **21\u202fdays** total before you must return it.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 839, "input_tokens": 262, "output_tokens": 132, "cost": 0.0001185, "cached": false}

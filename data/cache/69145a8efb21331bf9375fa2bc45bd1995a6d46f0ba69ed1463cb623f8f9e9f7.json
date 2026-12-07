@@ -1,0 +1,1 @@
+{"text": "The sum of the first 20 positive integers is 210.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 266, "input_tokens": 276, "output_tokens": 17, "cost": 3.44e-05, "cached": false}

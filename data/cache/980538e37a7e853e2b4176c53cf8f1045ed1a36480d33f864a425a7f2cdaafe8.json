@@ -1,0 +1,1 @@
+{"text": "A second-year student can come back to the hostel until **11:30 PM**.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 1361, "input_tokens": 362, "output_tokens": 20, "cost": 4.42e-05, "cached": false}

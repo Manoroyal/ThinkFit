@@ -1,0 +1,1 @@
+{"text": "No. Supplementary exams are limited to a maximum of **two** failed courses per semester. Since the student failed three courses, they can only take supplementary exams for two of them; the third course must be repeated.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 638, "input_tokens": 401, "output_tokens": 152, "cost": 7.567e-05, "cached": false}

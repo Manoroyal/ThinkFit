@@ -1,0 +1,1 @@
+{"text": "Paris", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 331, "input_tokens": 31, "output_tokens": 2, "cost": 3.9e-06, "cached": false}

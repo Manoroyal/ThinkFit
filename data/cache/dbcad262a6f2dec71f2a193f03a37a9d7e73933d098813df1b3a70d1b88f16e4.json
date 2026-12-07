@@ -1,0 +1,1 @@
+{"text": "10", "tier": "verifier", "model": "qwen/qwen3.8-27b", "latency_ms": 151, "input_tokens": 269, "output_tokens": 3, "cost": 2.81e-05, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "The tuition refund is 50\u202f% of Rs\u202f90,000 = Rs\u202f45,000.  \nAfter deducting the Rs\u202f2,000 processing fee, the student receives **Rs\u202f43,000**.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 839, "input_tokens": 384, "output_tokens": 188, "cost": 0.0001704, "cached": false}

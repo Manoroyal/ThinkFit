@@ -1,0 +1,1 @@
+{"text": "Based on the context provided, the fees are as follows:\n\n*   **Tuition:** Rs 90,000 per semester\n*   **Hostel Fee:** Rs 35,000 per semester\n\nThe total fee per semester is **Rs 125,000**.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 597, "input_tokens": 337, "output_tokens": 66, "cost": 6.01e-05, "cached": false}

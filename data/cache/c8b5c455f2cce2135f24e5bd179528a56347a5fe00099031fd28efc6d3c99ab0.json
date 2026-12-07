@@ -1,0 +1,1 @@
+{"text": "A student may borrow up to **4 books** for **14 days**.  \nThe loan can be renewed **once**, adding an additional **7 days**.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 695, "input_tokens": 277, "output_tokens": 119, "cost": 5.647e-05, "cached": false}

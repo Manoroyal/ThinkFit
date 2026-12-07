@@ -1,0 +1,1 @@
+{"text": "You can keep a book for 14\u202fdays.  \nIf you need more time, you may renew the loan once for an additional 7\u202fdays, making a maximum of 21\u202fdays before it must be returned.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 439, "input_tokens": 262, "output_tokens": 182, "cost": 7.425e-05, "cached": false}

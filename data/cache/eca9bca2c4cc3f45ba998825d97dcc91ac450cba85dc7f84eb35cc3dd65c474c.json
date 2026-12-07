@@ -1,0 +1,1 @@
+{"text": "Romeo and Juliet was written by William Shakespeare.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 421, "input_tokens": 83, "output_tokens": 12, "cost": 1.31e-05, "cached": false}

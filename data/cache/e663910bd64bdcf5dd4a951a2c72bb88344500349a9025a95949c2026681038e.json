@@ -1,0 +1,1 @@
+{"text": "5 kilometers is equal to **5,000 meters**.\n\n**Calculation:**\n$$ 5 \\text{ km} \\times 1,000 \\text{ meters/km} = 5,000 \\text{ meters} $$", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 1216, "input_tokens": 31, "output_tokens": 56, "cost": 2.55e-05, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "12.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 532, "input_tokens": 90, "output_tokens": 33, "cost": 3.33e-05, "cached": false}

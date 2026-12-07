@@ -1,0 +1,1 @@
+{"text": "The late fee is Rs 200 per day, capped at Rs 5000.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 233, "input_tokens": 343, "output_tokens": 22, "cost": 4.31e-05, "cached": false}

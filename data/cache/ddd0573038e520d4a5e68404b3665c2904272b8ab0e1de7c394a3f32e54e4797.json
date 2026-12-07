@@ -1,0 +1,1 @@
+{"text": "The student qualifies for the 50\u202f% tuition waiver.  \n\n- Tuition per semester:\u202fRs\u202f90,000  \n- 50\u202f% of Rs\u202f90,000 = **Rs\u202f45,000**  \n\nSo the waiver amount is **Rs\u202f45,000 per semester**.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 745, "input_tokens": 594, "output_tokens": 169, "cost": 0.0001905, "cached": false}

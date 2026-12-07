@@ -1,0 +1,1 @@
+{"text": "The sum of the first 20 positive integers is 210.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 529, "input_tokens": 307, "output_tokens": 111, "cost": 5.632e-05, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "The weighted average is:\n\n\\[\n(72 \\times 0.20) + (85 \\times 0.30) + (91 \\times 0.50) = 14.4 + 25.5 + 45.5 = 85.4\n\\]\n\n**Weighted average = 85.4**.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 945, "input_tokens": 406, "output_tokens": 185, "cost": 0.0001719, "cached": false}

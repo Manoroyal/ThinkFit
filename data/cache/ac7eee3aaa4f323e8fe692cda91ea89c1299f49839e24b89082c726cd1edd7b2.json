@@ -1,0 +1,1 @@
+{"text": "William Shakespeare wrote *Romeo and Juliet*.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 545, "input_tokens": 87, "output_tokens": 39, "cost": 3.645e-05, "cached": false}

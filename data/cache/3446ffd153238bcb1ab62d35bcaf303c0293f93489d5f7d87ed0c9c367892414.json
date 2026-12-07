@@ -1,0 +1,1 @@
+{"text": "144 divided by 12 equals **12**.", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 634, "input_tokens": 141, "output_tokens": 57, "cost": 5.535e-05, "cached": false}

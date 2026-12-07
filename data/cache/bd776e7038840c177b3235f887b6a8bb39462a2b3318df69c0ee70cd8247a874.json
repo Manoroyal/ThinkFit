@@ -1,0 +1,1 @@
+{"text": "There are \\(\\binom{12}{2} = \\frac{12 \\times 11}{2} = 66\\) handshakes.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 746, "input_tokens": 356, "output_tokens": 135, "cost": 6.72e-05, "cached": false}

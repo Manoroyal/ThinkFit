@@ -1,0 +1,1 @@
+{"text": "\u092e\u0941\u091d\u0947 \u0907\u0938\u0915\u093e \u0909\u0924\u094d\u0924\u0930 \u0928\u0939\u0940\u0902 \u092a\u0924\u093e\u0964", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 337, "input_tokens": 100, "output_tokens": 11, "cost": 1.44e-05, "cached": false}

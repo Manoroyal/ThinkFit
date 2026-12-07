@@ -1,0 +1,1 @@
+{"text": "CORRECT", "tier": "judge", "model": "openai/gpt-oss-20b", "latency_ms": 585, "input_tokens": 235, "output_tokens": 90, "cost": 0.0002955, "cached": false}

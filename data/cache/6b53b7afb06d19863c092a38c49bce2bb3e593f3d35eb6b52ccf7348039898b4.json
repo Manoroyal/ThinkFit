@@ -1,0 +1,1 @@
+{"text": "The sum of the first\u202f20\u202fpositive integers is  \n\n\\[\n\\frac{20 \\times 21}{2}=210.\n\\]", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 635, "input_tokens": 93, "output_tokens": 74, "cost": 5.835e-05, "cached": false}

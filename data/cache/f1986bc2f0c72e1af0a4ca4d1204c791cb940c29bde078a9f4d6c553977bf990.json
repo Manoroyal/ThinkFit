@@ -1,0 +1,1 @@
+{"text": "The curfew is 10:30 PM for first-year students and 11:30 PM for all other students.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 260, "input_tokens": 168, "output_tokens": 29, "cost": 2.84e-05, "cached": false}

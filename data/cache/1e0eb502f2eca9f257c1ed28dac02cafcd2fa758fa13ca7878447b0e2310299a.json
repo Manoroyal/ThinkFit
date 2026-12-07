@@ -1,0 +1,1 @@
+{"text": "You would owe a late fee of **\u20b92,400**.", "tier": "medium", "model": "openai/gpt-oss-20b", "latency_ms": 575, "input_tokens": 375, "output_tokens": 99, "cost": 5.783e-05, "cached": false}

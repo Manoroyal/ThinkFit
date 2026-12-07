@@ -1,0 +1,1 @@
+{"text": "The grievance cell responds within 10 working days.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 172, "input_tokens": 111, "output_tokens": 13, "cost": 1.63e-05, "cached": false}

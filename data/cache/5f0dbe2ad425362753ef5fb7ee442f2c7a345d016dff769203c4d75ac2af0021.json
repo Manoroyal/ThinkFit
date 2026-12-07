@@ -1,0 +1,1 @@
+{"text": "12", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 186, "input_tokens": 36, "output_tokens": 3, "cost": 4.8e-06, "cached": false}

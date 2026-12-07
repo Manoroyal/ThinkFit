@@ -1,0 +1,1 @@
+{"text": "You can keep a library book for up to 21 days in total. This includes the initial 14-day loan period plus one renewal for an additional 7 days.", "tier": "easy", "model": "qwen/qwen3.8-27b", "latency_ms": 429, "input_tokens": 213, "output_tokens": 37, "cost": 3.61e-05, "cached": false}

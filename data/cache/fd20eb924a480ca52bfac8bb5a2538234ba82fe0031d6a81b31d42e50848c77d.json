@@ -1,0 +1,1 @@
+{"text": "You owe a late fee of **Rs\u202f2,400** (12\u202fdays\u202f\u00d7\u202fRs\u202f200 per day).", "tier": "large", "model": "openai/gpt-oss-120b", "latency_ms": 735, "input_tokens": 375, "output_tokens": 113, "cost": 0.00012405, "cached": false}

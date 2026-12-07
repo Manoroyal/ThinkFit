@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThinkFit</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="app">
+  <aside>
+    <div class="brand">ThinkFit</div>
+    <div class="tag">Right-sized reasoning for every question.</div>
+    <button id="newChat">+ New chat</button>
+    <div class="label">Recent</div>
+    <div id="chatList"></div>
+    <div class="spacer"></div>
+    <div class="label">Mode</div>
+    <select id="mode">
+      <option value="auto">ThinkFit (auto)</option>
+      <option value="large">Always large model</option>
+      <option value="rag_large">Always RAG + large model</option>
+    </select>
+    <label class="small"><input type="checkbox" id="showDetails"> Show details by default</label>
+    <div class="label">Documents</div>
+    <div id="fileList" class="small">None added yet</div>
+    <button id="clearDocs" class="small link-btn">Clear documents</button>
+    <div class="small">Free model tiers may use prompts for training. Do not upload private files.</div>
+  </aside>
+
+  <main>
+    <div id="messages"><div class="col" id="thread"></div></div>
+    <div id="composer">
+      <div class="chips" id="attached"></div>
+      <div class="chips" id="status"></div>
+      <div class="box">
+        <input type="file" id="file" accept=".pdf,.docx,.pptx,.xlsx,.csv,.txt,.md,.json,.png,.jpg,.jpeg,.webp" multiple hidden>
+        <button class="icon" id="attach" title="Add documents">+</button>
+        <textarea id="input" rows="1" placeholder="Ask anything..."></textarea>
+        <select id="voiceLang" title="Voice language">
+  <option value="">Auto (browser)</option>
+  <option value="en-IN">English</option>
+  <option value="hi-IN">हिन्दी</option>
+  <option value="kn-IN">ಕನ್ನಡ</option>
+  <option value="ta-IN">தமிழ்</option>
+  <option value="te-IN">తెలుగు</option>
+  <option value="ml-IN">മലയാളം</option>
+  <option value="mr-IN">मराठी</option>
+  <option value="bn-IN">বাংলা</option>
+</select>
+        <button class="icon" id="mic" title="Speak">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+        </button>
+        <button class="icon" id="send" title="Send">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg>
+        </button>
+      </div>
+      <div class="small hint">ThinkFit can make mistakes. Check important answers.</div>
+    </div>
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
