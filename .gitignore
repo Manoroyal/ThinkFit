@@ -1,3 +1,13 @@
+# Environment variables
 .env
+
+# Virtual environment
 venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Application data
+data/cache/
+data/chats.db
